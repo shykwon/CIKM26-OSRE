@@ -1,0 +1,18 @@
+# OSRE — runtime dependencies
+#
+# Tested on Python 3.8 / CUDA 12.1 / NVIDIA GTX 1080 Ti with:
+#   torch==2.4.1   numpy==1.24.4   scipy==1.10.1   matplotlib==3.7.0   pandas==1.5.3
+#
+# Loose pins below cover both that exact stack and reasonably newer versions.
+# Note on GPUs: torch >=2.5 drops compute capability sm_61. If your GPU is
+# 1080 Ti / Tesla P40 / Quadro P-series, install `torch<2.5` explicitly.
+
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pandas>=1.5
+
+# Data preparation (only needed to (re)generate npz from raw via
+# scripts/generate_training_data.py):
+# h5py>=3.0   # for METR-LA .h5
